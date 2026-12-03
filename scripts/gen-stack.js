@@ -15,25 +15,31 @@ const fs = require('fs');
 
 const COLUMNS = [
   ['LANGUAGES', [
+    ['Go',          '#00ADD8'],
     ['Python',      '#3776AB'],
+    ['Rust',        '#DEA584'],
     ['TypeScript',  '#3178C6'],
-    ['JavaScript',  '#F7DF1E'],
-    ['PHP',         '#8892BF'],
-    ['R',           '#276DC3'],
+    ['SQL',         '#E38C00'],
   ]],
-  ['BACKEND', [
-    ['Laravel',     '#FF2D20'],
-    ['Flask',       '#D8D5EA'],
-    ['Node.js',     '#43A047'],
+  ['CLOUD & K8S', [
+    ['Kubernetes',  '#326CE5'],
+    ['Helm',        '#7B9FE0'],
+    ['Argo CD',     '#EF7B4D'],
+    ['Terraform',   '#7B42BC'],
+    ['AWS · GCP · Azure', '#FF9900'],
   ]],
-  ['FRONTEND', [
-    ['Next.js',     '#D8D5EA'],
-    ['Tailwind',    '#38BDF8'],
+  ['RELIABILITY', [
+    ['Prometheus',  '#E6522C'],
+    ['Grafana',     '#F46800'],
+    ['OpenTelemetry', '#F5A800'],
+    ['Envoy',       '#AC6199'],
+    ['Kyverno · cosign', '#4d9c8b'],
   ]],
-  ['DATA & TOOLING', [
-    ['pandas',      '#E70488'],
-    ['Jupyter',     '#F37626'],
-    ['Git',         '#F05032'],
+  ['DATA & RESEARCH', [
+    ['PostgreSQL',  '#4169E1'],
+    ['etcd',        '#419EDA'],
+    ['scikit-learn','#F7931E'],
+    ['pyRiemann · EEG', '#D4537E'],
     ['GitHub Actions', '#2088FF'],
   ]],
 ];
