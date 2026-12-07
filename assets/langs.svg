@@ -7,22 +7,22 @@
   <g clip-path="url(#round)">
     <rect x="30" y="40" width="700" height="13" fill="#1a1926"/>
     <rect x="30.00" y="40" width="0" height="13" fill="#3572A5">
-      <animate attributeName="width" values="0;162.79" dur="0.9s" begin="0.24s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+      <animate attributeName="width" values="0;166.67" dur="0.9s" begin="0.24s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
     </rect>
-    <rect x="192.79" y="40" width="0" height="13" fill="#DA5B0B">
-      <animate attributeName="width" values="0;97.67" dur="0.9s" begin="0.33s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+    <rect x="196.67" y="40" width="0" height="13" fill="#DA5B0B">
+      <animate attributeName="width" values="0;100.00" dur="0.9s" begin="0.33s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
     </rect>
-    <rect x="290.46" y="40" width="0" height="13" fill="#3178C6">
-      <animate attributeName="width" values="0;81.40" dur="0.9s" begin="0.42s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+    <rect x="296.67" y="40" width="0" height="13" fill="#3178C6">
+      <animate attributeName="width" values="0;83.33" dur="0.9s" begin="0.42s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
     </rect>
-    <rect x="371.86" y="40" width="0" height="13" fill="#7F77DD">
-      <animate attributeName="width" values="0;81.40" dur="0.9s" begin="0.51s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+    <rect x="380.00" y="40" width="0" height="13" fill="#7F77DD">
+      <animate attributeName="width" values="0;83.33" dur="0.9s" begin="0.51s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
     </rect>
-    <rect x="453.26" y="40" width="0" height="13" fill="#F34B7D">
-      <animate attributeName="width" values="0;48.84" dur="0.9s" begin="0.60s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+    <rect x="463.33" y="40" width="0" height="13" fill="#F34B7D">
+      <animate attributeName="width" values="0;50.00" dur="0.9s" begin="0.60s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
     </rect>
-    <rect x="502.10" y="40" width="0" height="13" fill="#198CE7">
-      <animate attributeName="width" values="0;32.56" dur="0.9s" begin="0.69s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+    <rect x="513.33" y="40" width="0" height="13" fill="#198CE7">
+      <animate attributeName="width" values="0;33.33" dur="0.9s" begin="0.69s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
     </rect>
   </g>
   <g opacity="0">
@@ -61,5 +61,5 @@
     <text x="518" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#CECBF6">R</text>
     <text x="678" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8F8AB8">2 repos</text>
   </g>
-  <text x="30" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#565273">generated from the GitHub API · 44 public repos</text>
+  <text x="30" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#565273">generated from the GitHub API · 43 public repos</text>
 </svg>
